@@ -1,4 +1,4 @@
-# Copyright (C) 2023-2025 The cargo-http-registry Developers
+# Copyright (C) 2023-2026 The cargo-http-registry Developers
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 # Please see the documentation for all configuration options:
@@ -11,7 +11,7 @@ updates:
     rebase-strategy: auto
     directory: /
     schedule:
-      interval: daily
+      interval: weekly
   - package-ecosystem: cargo
     # Limit to one outstanding version update, because concurrent
     # lockfile changes could potentially conflict.
@@ -20,4 +20,4 @@ updates:
     versioning-strategy: auto
     directory: /
     schedule:
-      interval: daily
+      interval: weekly
